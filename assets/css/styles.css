@@ -340,6 +340,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 .rating-summary strong { color: var(--white); }
 .stars { color: var(--red); letter-spacing: 3px; font-size: 1.1rem; }
 .review-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; }
+/* A single review sits centered instead of stretching full width */
+.review-grid > .review:only-child { width: 100%; max-width: 760px; justify-self: center; }
 .review { margin: 0; background: var(--card-2); border-radius: var(--radius); padding: 30px; display: flex; flex-direction: column; gap: 16px; }
 .review blockquote { margin: 0; font-size: 1.02rem; line-height: 1.7; color: #eaeaea; flex: 1; }
 .review figcaption { display: flex; align-items: center; gap: 12px; }
@@ -549,7 +551,8 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
   .hero-shade { background: linear-gradient(0deg, rgba(8,8,8,.95) 0%, rgba(8,8,8,.75) 55%, rgba(8,8,8,.35) 100%); }
   .hero-notch { display: none; }
   .hero-trust { margin-top: 22px; }
-  .hero-actions .btn { flex: 1 1 100%; }
+  /* Phones already have the sticky Call / Free Quote bar, so the hero buttons would be duplicates */
+  .hero-actions { display: none; }
   .cta-actions .btn { flex: 1 1 100%; }
   .service-grid, .work-grid { grid-template-columns: 1fr; }
   .work-card:last-child .photo { aspect-ratio: 1 / .8; }
@@ -654,4 +657,11 @@ svg { width: 1em; height: 1em; fill: none; stroke: currentColor; stroke-width: 2
 @media (max-width: 600px) {
   .upgrades { padding: 22px 20px; }
   .upgrade { flex-direction: column; gap: 2px; }
+}
+
+/* Phones: skip empty photo placeholders on the services cards, and give footer links bigger tap areas */
+@media (max-width: 600px) {
+  .svc-card:has(.svc-photo:not(.has-img)) { padding-top: 30px; }
+  .svc-card .svc-photo:not(.has-img) { display: none; }
+  .site-footer li a { display: inline-block; padding: 6px 0; }
 }

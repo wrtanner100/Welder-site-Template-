@@ -50,7 +50,7 @@ const business = {
 const copy = {
   description: 'Fence and gate installation, repair and staining for homes, farms and businesses in Heber Springs and surrounding Arkansas towns.',
   hero: {
-    rating: '[#] Google reviews', // five stars are added automatically
+    rating: '13 Google reviews', // five stars are added automatically
     // Three lines. The third line is shown in the accent color.
     lines: ['Fences & Gates', 'Built Right in', 'Heber Springs & Beyond'],
     lead: 'Privacy fences, custom gates and decorative fencing for homes and businesses across Heber Springs and the surrounding Arkansas towns. Set straight, built solid, priced fairly.',
@@ -83,7 +83,7 @@ const copy = {
   },
   reviews: {
     heading: 'What Our Customers Say',
-    summary: '<strong>5-star rated</strong> &middot; [#] reviews from local customers',
+    summary: '<strong>13 Google reviews</strong> from local customers',
     button: 'Read all reviews',
   },
   areas: {
@@ -146,9 +146,7 @@ const aboutPhoto = 'gallery/project-04.svg';
 // Reviews shown on every page. Paste REAL reviews word for word, with the reviewer's name
 // as it appears on the review site. Never invent reviews.
 const reviews = [
-  { quote: '[Paste a real customer review here, word for word.]', name: '[Customer Name]', source: 'Google review' },
-  { quote: '[Paste a real customer review here, word for word.]', name: '[Customer Name]', source: 'Google review' },
-  { quote: '[Paste a real customer review here, word for word.]', name: '[Customer Name]', source: 'Google review' },
+  { quote: 'If you’re looking for a reliable fencing company that combines great service with exceptional workmanship, Deyo is the way to go', name: 'Chris Zane', source: 'Google review' },
 ];
 
 // City pages. The first city with `featured: true` gets the big card.
