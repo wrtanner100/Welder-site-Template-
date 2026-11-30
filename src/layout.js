@@ -21,10 +21,10 @@ const icons = {
   instagram: '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>',
 };
 
-// Logo: assets/img/logo.png (transparent PNG, 642x240, shown at 64px tall so it stays sharp on retina screens).
+// Logo: assets/img/logo.svg (vector, sharp at any size). assets/img/logo.png is a 634x240 copy for places that need a PNG.
 const logo = (root) => `
 <a href="${root}" class="logo" aria-label="${esc(b.name)} home">
-  <img src="${root}assets/img/logo.png" alt="${esc(b.name)}" width="171" height="64" />
+  <img src="${root}assets/img/logo.svg" alt="${esc(b.name)}" width="169" height="64" />
 </a>`;
 
 const awardBadge = () => {
